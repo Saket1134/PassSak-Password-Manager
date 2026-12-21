@@ -120,9 +120,6 @@ PassSak/
 │   ├── server.js
 │   ├── package.json
 │   └── ...
-├── screenshots/
-│   ├── dashboard.png
-│   └── mongodb-database.png
 ├── .gitignore
 └── README.md
 ```
