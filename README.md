@@ -212,31 +212,6 @@ uses different values.*
 
 ------------------------------------------------------------------------
 
-## 7. Screenshots and Demonstration
-
-### Application Dashboard
-
-The dashboard provides an interface to add, view, edit, delete and copy
-saved website credentials.
-
-![PassSak Application Dashboard](screenshots/dashboard.png)
-
-### MongoDB Database Integration
-
-MongoDB Compass displays the PassSak database and its password
-collection containing the stored website credentials.
-
-![PassSak MongoDB Database](screenshots/mongodb-database.png)
-
-### Demonstration
-
-GitHub Repository:\
-https://github.com/Saket1134/PassSak-Password-Manager
-
-Add a link to a short demonstration video here if available.
-
-------------------------------------------------------------------------
-
 ## 8. AI Development Experience -- Code0
 
 Code0, the VS Code AI development extension, is intended to support
