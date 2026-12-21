@@ -212,7 +212,7 @@ uses different values.*
 
 ------------------------------------------------------------------------
 
-## 8. AI Development Experience -- Code0
+## 7. AI Development Experience -- Code0
 
 Code0, the VS Code AI development extension, is intended to support
 AI-assisted development during the creation of PassSak.
@@ -226,7 +226,7 @@ the examples below to accurately describe your development experience.
 
 ------------------------------------------------------------------------
 
-## 9. Specific Code0 Development Activities
+## 8. Specific Code0 Development Activities
 
 The following are suggested documentation headings. Complete them with
 your actual Code0 prompts and outcomes.
@@ -278,7 +278,7 @@ your actual Code0 prompts and outcomes.
 
 ------------------------------------------------------------------------
 
-## 10. Testing
+## 9. Testing
 
 Use the following test cases as a checklist. Record the actual result of
 each test before submission.
@@ -301,7 +301,7 @@ implemented and run them.
 
 ------------------------------------------------------------------------
 
-## 11. Security Notes and Future Enhancements
+## 10. Security Notes and Future Enhancements
 
 The supplied MongoDB screenshot appears to show password values in
 plaintext. Do not describe stored credentials as encrypted unless
@@ -327,7 +327,7 @@ credentials are different operations.
 
 ------------------------------------------------------------------------
 
-## 12. Developer Information
+## 11. Developer Information
 
 **Developer:** Saket Tejpal
 
